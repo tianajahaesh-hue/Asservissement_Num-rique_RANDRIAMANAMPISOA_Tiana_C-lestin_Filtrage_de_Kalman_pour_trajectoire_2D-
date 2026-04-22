@@ -17,4 +17,11 @@ Ce projet implémente une commande PID numérique pour l'asservissement en posit
 
 ### Avec Python
 ```bash
+# creaction d'envirenement
+python -m venv env
+# activation d'envirenement
+.\env\Scripts\activate
+# installation des dependances 
+pip install -r requirements.txt
+# execution
 python 'FILTRAGE KALMAN 2D'.py
