@@ -1,8 +1,8 @@
-# Asservissement_Num-rique_RANDRIAMANAMPISOA_Tiana_C-lestin_Filtrage_de_Kalman_pour_trajectoire_2D
-`src/`
+# Asservissement_Num-rique_RANDRIAMANAMPISOA_Tiana_Célestin_Filtrage_de_Kalman_pour_trajectoire_2D
+
 # Asservissement Numérique - Filtrage_de_Kalman_pour_trajectoire_2D
 
-Auteur : DUPONT Jean  
+Auteur : RANDRIAMANAMPISOA Tiana Célestin
 Projet : Filtrage de Kalman pour trajectoire 2D
 Date : 22 Avril 2026  
 
@@ -10,12 +10,11 @@ Date : 22 Avril 2026
 Ce projet implémente une commande PID numérique pour l'asservissement en position d'un moteur à courant continu.
 
 ## Structure du dépôt
-- `src/` : Code source principal
-- `tests/` : Tests unitaires
-- `README.md` : Ce fichier
+- `FILTRAGE KALMAN 2D.py` : Code source principal
+- `README.md` : Ce fichier description 
 
 ## Comment exécuter le code ?
 
 ### Avec Python
 ```bash
-python src/asservissement.py
+python 'FILTRAGE KALMAN 2D'.py
